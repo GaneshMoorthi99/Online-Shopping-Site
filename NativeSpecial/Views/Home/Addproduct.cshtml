@@ -1,0 +1,17 @@
+﻿@model NativeSpecial.Models.Items;
+
+@{
+    Layout = "_Layout";
+}
+<div class="container d-flex justify-content-center">
+
+    <form method="post" action="SaveData">
+        @Html.EditorForModel()
+        <button class="btn btn-success mt-3" asp-action="SaveData" asp-controller="Home">Submit</button>
+        <button class="btn btn-primary mt-3" asp-action="UpdateData" asp-controller="Home">Update</button>
+        <button class="btn btn-danger mt-3" asp-action="DeleteData" asp-controller="Home">Delete</button>
+
+    </form>
+</div>
+
+

@@ -1,0 +1,75 @@
+﻿<!DOCTYPE html>
+
+<html>
+<head>
+    <link href="~/bootstrap-5.3.8-dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="~/bootstrap-5.3.8-dist/css/bootstrap.rtl.min.css" rel="stylesheet" />
+    <link href="~/bootstrap-5.3.8-dist/css/bootstrap.rtl.css" rel="stylesheet" />
+    <link href="~/bootstrap-5.3.8-dist/css/bootstrap.css" rel="stylesheet" />
+    <meta name="viewport" content="width=device-width" />
+    <title>@ViewBag.Title</title>
+</head>
+<body>
+    @*   Header Content *@
+    <header>
+        <nav class="navbar navbar-light ">
+            <a href="/" class="navbar-brand text-primary fs-2">nativespecial.com</a>
+            <div class="d-flex">
+                <form class="d-flex w-350px ">
+                    <input class="form-control " style="width:350px;height:50px" type="search" placeholder="Search" aria-label="Search">
+                </form>
+            </div>
+            <div class="navbar-expand">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a href="" class="nav-link">My account</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="" class="nav-link">My bag</a>
+                    </li>
+                </ul>
+
+            </div>
+        </nav>
+    </header>
+
+    @*  Nav content *@
+    <nav class="navbar  bg-secondary-subtle d-flex justify-content-center p-2">
+        <div class="navbar-expand">
+            <ul class="navbar-nav ">
+                <li class="nav-item ">
+                    <a href="" class="nav-link">Combo offers</a>
+                </li>
+                <li class="nav-item ">
+                    <a href="" class="nav-link">Andrapradesh</a>
+                </li>
+                <li class="nav-item ">
+                    <a href="" class="nav-link">Tamilnadu</a>
+                </li>
+                <li class="nav-item ">
+                    <a href="" class="nav-link">Kids special</a>
+                </li>
+                <li class="nav-item ">
+                    <a href="" class="nav-link">Express order</a>
+                </li>
+                <li class="nav-item ">
+                    <a href="" class="nav-link">Send your greedings</a>
+                </li>
+                <li class="nav-item ">
+                    <a href="" class="nav-link">Track your order shipment</a>
+                </li>
+                <li class="nav-item ">
+                    <a href="" class="nav-link">Blog</a>
+                </li>
+                <li class="nav-item ">
+                    <a href="" class="nav-link">Today's offer</a>
+                </li>
+            </ul>
+        </div>
+
+    </nav>
+    <div>
+        @RenderBody()
+    </div>
+</body>
+</html>

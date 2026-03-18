@@ -1,0 +1,30 @@
+﻿@model NativeSpecial.Models.Register;
+
+
+<form asp-action="Update" method="post">
+
+    <div>
+        <label>Name</label>
+        <input asp-for="Name" class="form-control" />
+    </div>
+
+    <div>
+        <label>Gmail</label>
+        <input asp-for="Gmail" readonly class="form-control" />
+    </div>
+
+    <div>
+        <label>PhoneNo</label>
+        <input asp-for="PhoneNo" class="form-control" />
+    </div>
+
+    <div>
+        <label>Password</label>
+        <input asp-for="Password" class="form-control" />
+    </div>
+
+    <button class="btn btn-primary mt-3" asp-action="UpdateData" asp-controller="Login">Update</button>
+    <button class="btn btn-danger mt-3" asp-action="DeleteData" asp-controller="Login">Delete</button>
+
+</form>
+

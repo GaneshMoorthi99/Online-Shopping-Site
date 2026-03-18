@@ -1,0 +1,21 @@
+﻿@model NativeSpecial.Models.Register;
+
+<form asp-action="Loginpage" asp-controller="Login" method="post">
+
+    <div>
+        <label>Gmail</label>
+        <input asp-for="Gmail" class="form-control" />
+    </div>
+
+    <div>
+        <label>Password</label>
+        <input asp-for="Password" type="password" class="form-control" />
+    </div>
+
+    <button type="submit" class="btn btn-primary mt-3">
+        Login
+    </button>
+
+
+
+</form>
